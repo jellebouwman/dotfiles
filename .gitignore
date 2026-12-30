@@ -8,3 +8,11 @@
 .pi/agent/sessions/
 .pi/agent/install/
 .pi/agent/bin/
+
+# herdr runtime/session state
+.config/herdr/*.log
+.config/herdr/*.sock
+.config/herdr/*.sock.*
+.config/herdr/.plugins.lock
+.config/herdr/session.json
+.config/herdr/session-snapshots/
