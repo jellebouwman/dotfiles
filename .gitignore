@@ -1,1 +1,10 @@
 .DS_Store
+
+# pi secrets and machine-local/runtime state
+.pi/agent/auth.json
+.pi/agent/mcp-auth.json
+.pi/agent/models-store.json
+.pi/agent/trust.json
+.pi/agent/sessions/
+.pi/agent/install/
+.pi/agent/bin/
